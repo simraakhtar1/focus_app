@@ -1,0 +1,166 @@
+.active-session-banner {
+  position: relative;
+  background: #f8f4e8;
+  border: 1px solid #e0d5c2;
+  border-radius: 14px;
+  padding: 20px 22px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+}
+
+.asb-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Live indicator */
+.asb-live-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #e7f2e7;
+  padding: 6px 14px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  color: #3b5f3b;
+}
+
+.asb-live-dot {
+  width: 10px;
+  height: 10px;
+  background: #3b5f3b;
+  border-radius: 50%;
+  animation: live-pulse 1.5s ease-in-out infinite;
+  box-shadow: 0 0 8px rgba(59, 95, 59, 0.6);
+}
+
+@keyframes live-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.3);
+    opacity: 0.7;
+  }
+}
+
+.asb-live-text {
+  color: #3b5f3b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Main content layout */
+.asb-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.asb-info {
+  flex: 1;
+}
+
+.asb-title {
+  color: #3d372f;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.asb-title i {
+  font-size: 24px;
+  color: #3b5f3b;
+}
+
+.asb-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  color: #6b5e4e;
+}
+
+.asb-course,
+.asb-session-name,
+.asb-teacher {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.asb-course {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Join button */
+.asb-join-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  background: #3b5f3b;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(59, 95, 59, 0.18);
+  white-space: nowrap;
+}
+
+.asb-join-btn i:first-child {
+  font-size: 22px;
+}
+
+.asb-arrow {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.asb-join-btn:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 10px 28px rgba(59, 95, 59, 0.2);
+}
+
+.asb-join-btn:hover .asb-arrow {
+  transform: translateX(4px);
+}
+
+.asb-join-btn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .asb-main {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .asb-title {
+    font-size: 20px;
+  }
+
+  .asb-details {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .asb-join-btn {
+    justify-content: center;
+    padding: 16px 24px;
+  }
+}

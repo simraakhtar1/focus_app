@@ -1,0 +1,56 @@
+# Video files (legacy and new backend structure)
+static/videos/*.avi
+static/videos/*.mp4
+backend/static/videos/*.avi
+backend/static/videos/*.mp4
+
+# Generated report files (legacy and new backend structure)
+static/reports/*.txt
+static/reports/*.pdf
+backend/static/reports/*.txt
+backend/static/reports/*.pdf
+backend/static/reports/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Documentation and test files
+docs/
+test_api.py
+*_test.py
+*.backup*
+app_old.py
+
+# Unused templates
+templates/analytics.html
+templates/history.html
+
+# Cleanup scripts (optional - keep if you want)
+cleanup_project.py
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Test caches and coverage
+.pytest_cache/
+.coverage
